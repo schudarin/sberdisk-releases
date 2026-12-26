@@ -3,6 +3,11 @@ description: Предложить новую функцию или улучше�
 title: "[Feature] "
 labels: ["enhancement"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Это репозиторий неофициального клиента SberDisk (проект не связан со Сбером).
+
   - type: dropdown
     id: platform
     attributes:

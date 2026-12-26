@@ -4,7 +4,7 @@
 
 <h1>SberDisk</h1>
 
-<p>Нативный клиент СберДиска для macOS и Windows: двусторонняя синхронизация, панель быстрого сброса, редактор скриншотов и CLI.</p>
+<p>Неофициальный клиент СберДиска для macOS и Windows: двусторонняя синхронизация, панель быстрого сброса, редактор скриншотов и CLI.</p>
 
 <p>
   <a href="https://github.com/schudarin/sberdisk-releases/releases/latest">
@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/macOS-13%2B%20Apple%20Silicon-28C958?labelColor=161B18&style=flat-square" alt="macOS 13+ Apple Silicon">
   <img src="https://img.shields.io/badge/Windows-11%20x64-28C958?labelColor=161B18&style=flat-square" alt="Windows 11 x64">
   <img src="https://img.shields.io/badge/%D0%9E%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-ECDSA%20P--256-28C958?labelColor=161B18&style=flat-square" alt="Обновления ECDSA P-256">
+  <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%9D%D0%B5%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-3A433E?labelColor=161B18&style=flat-square" alt="Неофициальный клиент">
 </p>
 
 <p>
@@ -28,6 +29,9 @@
 <img src="assets/hero-dark.jpg" width="100%" alt="Главное окно SberDisk">
 
 </div>
+
+> [!NOTE]
+> SberDisk: неофициальный клиент. Проект не связан со Сбером и не аффилирован с сервисом СберДиск.
 
 ## Скачать
 
