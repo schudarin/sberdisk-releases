@@ -25,9 +25,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <img src="assets/hero-dark.png" width="100%" alt="Главное окно SberDisk">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.jpg">
+  <img src="assets/hero-dark.jpg" width="100%" alt="Главное окно SberDisk">
 </picture>
 
 </div>
@@ -53,9 +53,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-dropshelf-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-dropshelf-light.png">
-    <img src="assets/showcase-dropshelf-dark.png" width="100%" alt="Панель быстрого сброса SberDisk">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-dropshelf-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-dropshelf-light.jpg">
+    <img src="assets/showcase-dropshelf-dark.jpg" width="100%" alt="Панель быстрого сброса SberDisk">
   </picture>
   <br>
   <sub>Панель быстрого сброса: четыре быстрых каталога и диалог выбора или создания папки.</sub>
@@ -63,9 +63,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-editor-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-editor-light.png">
-    <img src="assets/showcase-editor-dark.png" width="100%" alt="Редактор скриншотов SberDisk">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-editor-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-editor-light.jpg">
+    <img src="assets/showcase-editor-dark.jpg" width="100%" alt="Редактор скриншотов SberDisk">
   </picture>
   <br>
   <sub>Встроенный редактор скриншотов: аннотации, размытие фрагментов, обрезка и копирование в буфер.</sub>
@@ -77,9 +77,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-cli-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-cli-light.png">
-    <img src="assets/showcase-cli-dark.png" width="100%" alt="Раздел настроек CLI и агенты">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-cli-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-cli-light.jpg">
+    <img src="assets/showcase-cli-dark.jpg" width="100%" alt="Раздел настроек CLI и агенты">
   </picture>
   <br>
   <sub>Управление CLI, скиллом для агентов и примерами команд в настройках приложения.</sub>
