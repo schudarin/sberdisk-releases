@@ -1,0 +1,32 @@
+name: Предложение
+description: Предложить новую функцию или улучшение
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - Обе платформы
+        - macOS (Apple Silicon)
+        - Windows 11 (x64)
+        - CLI
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Задача или сценарий
+      description: Какую задачу нужно решить и чего сейчас не хватает?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предлагаемое решение
+      description: Как это должно работать с точки зрения пользователя?
+    validations:
+      required: true

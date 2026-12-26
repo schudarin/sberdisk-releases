@@ -1,0 +1,69 @@
+name: Ошибка
+description: Сообщить о сбое, ошибке синхронизации или проблеме интерфейса
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Перед отправкой убедитесь, что в описании и фрагменте журнала нет токенов, cookies, паролей и личных ссылок.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - macOS (Apple Silicon)
+        - Windows 11 (x64)
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: Версия ОС
+      placeholder: "Например: macOS 15.2 или Windows 11 24H2"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Версия SberDisk и канал
+      description: Посмотреть можно в «Настройки → О приложении».
+      placeholder: "Например: 0.1.0 (build 1), Публичный"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Что произошло
+      description: Коротко опишите проблему.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыть ...
+        2. Нажать ...
+        3. Появляется ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Фрагмент журнала или скриншот
+      description: "macOS: ~/Library/Logs/SberDisk/app.log. Перед вставкой удалите личные пути и данные."
+      render: text
