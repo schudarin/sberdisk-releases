@@ -24,11 +24,7 @@
   <a href="https://github.com/schudarin/sberdisk-releases/issues/new/choose">Сообщить об ошибке</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.jpg">
-  <img src="assets/hero-dark.jpg" width="100%" alt="Главное окно SberDisk">
-</picture>
+<img src="assets/hero-dark.jpg" width="100%" alt="Главное окно SberDisk">
 
 </div>
 
@@ -52,21 +48,13 @@
 - **Автообновления с проверкой подписи.** Клиент сам проверяет манифест `latest.json` через отдельную сессию без cookies, сверяет подпись ECDSA P-256 по `latest.json.sig` и проверяет SHA-256 архива перед заменой файлов.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-dropshelf-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-dropshelf-light.jpg">
-    <img src="assets/showcase-dropshelf-dark.jpg" width="100%" alt="Панель быстрого сброса SberDisk">
-  </picture>
+  <img src="assets/showcase-dropshelf-dark.jpg" width="100%" alt="Панель быстрого сброса SberDisk">
   <br>
   <sub>Панель быстрого сброса: четыре быстрых каталога и диалог выбора или создания папки.</sub>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-editor-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-editor-light.jpg">
-    <img src="assets/showcase-editor-dark.jpg" width="100%" alt="Редактор скриншотов SberDisk">
-  </picture>
+  <img src="assets/showcase-editor-dark.jpg" width="100%" alt="Редактор скриншотов SberDisk">
   <br>
   <sub>Встроенный редактор скриншотов: аннотации, размытие фрагментов, обрезка и копирование в буфер.</sub>
 </p>
@@ -76,11 +64,7 @@
 В комплект входит консольная утилита `sberdisk` (на Windows `sberdisk-cli.exe`) и скилл `SKILL.md` для AI-агентов. Утилита читает локальную сессию приложения (только на чтение) и обращается напрямую к API СберДиска, не затрагивая локальную папку синхронизации. На macOS симлинк и скилл ставятся в один клик в разделе «Настройки → CLI и агенты».
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/showcase-cli-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/showcase-cli-light.jpg">
-    <img src="assets/showcase-cli-dark.jpg" width="100%" alt="Раздел настроек CLI и агенты">
-  </picture>
+  <img src="assets/showcase-cli-dark.jpg" width="100%" alt="Раздел настроек CLI и агенты">
   <br>
   <sub>Управление CLI, скиллом для агентов и примерами команд в настройках приложения.</sub>
 </p>
